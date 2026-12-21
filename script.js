@@ -1,3 +1,5 @@
+const mediaBase = "./";
+
 const videos = [
   {
     name: "visual hereachy by RAID03 PRODUCTION FINAL.mp4",
