@@ -1,0 +1,9 @@
+{
+  "name": "olanfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "rm -rf dist && mkdir -p dist && cp index.html styles.css script.js manus-routes.json end-logo-reference.png OlansPixelsFont-Regular.ttf OlansPixelFont-Regular.ttf dist/ && echo 'Static site built in dist.'"
+  }
+}
