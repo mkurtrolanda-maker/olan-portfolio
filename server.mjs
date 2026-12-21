@@ -18,6 +18,12 @@ const mime = {
   ".webp": "image/webp",
   ".pdf": "application/pdf",
   ".mp4": "video/mp4",
+  ".ttf": "font/ttf",
+  ".rar": "application/vnd.rar",
+  ".doc": "application/msword",
+  ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  ".ppt": "application/vnd.ms-powerpoint",
+  ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
 };
 
 function safePath(urlPath) {
@@ -48,7 +54,7 @@ const server = createServer(async (req, res) => {
     const range = req.headers.range;
 
     if (range) {
-      const match = range.match(/bytes=(\\d*)-(\\d*)/);
+      const match = range.match(/bytes=(\d*)-(\d*)/);
       if (match) {
         const start = match[1] ? Number(match[1]) : Math.max(info.size - Number(match[2]), 0);
         const end = match[2] ? Number(match[2]) : info.size - 1;

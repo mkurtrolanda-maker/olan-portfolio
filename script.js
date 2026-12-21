@@ -4,33 +4,16 @@ const videos = [
   {
     name: "visual hereachy by RAID03 PRODUCTION FINAL.mp4",
     label: "visual hereachy by RAID03 production final",
-    path: `${mediaBase}${encodeURIComponent("visual hereachy by RAID03 PRODUCTION FINAL_ecd50f3d.mp4")}`,
+    path: `${mediaBase}${encodeURIComponent("visual hereachy by RAID03 PRODUCTION FINAL.mp4")}`,
   },
   {
     name: "from user to chooser V4.mp4",
     label: "from user to chooser V4",
-    path: `${mediaBase}${encodeURIComponent("from user to chooser V4_6234bb3d.mp4")}`,
+    path: `${mediaBase}${encodeURIComponent("from user to chooser V4.mp4")}`,
   },
 ];
 
-const englishVlogs = [
-  {
-    name: "Videovlog 3.mp4",
-    path: `${mediaBase}${encodeURIComponent("vlog 3_9e537fbe.mp4")}`,
-  },
-  {
-    name: "Videovlog 4.mp4",
-    path: `${mediaBase}${encodeURIComponent("vlog 4_e79ca0cb.mp4")}`,
-  },
-  {
-    name: "Videovlog 5.mp4",
-    path: `${mediaBase}${encodeURIComponent("vlog 5_613cf2d0.mp4")}`,
-  },
-  {
-    name: "Videovlog 6.mp4",
-    path: `${mediaBase}${encodeURIComponent("vlog 6_a01b7a74.mp4")}`,
-  },
-];
+const englishVlogs = [];
 
 const myBrandItems = [
   {
@@ -48,17 +31,17 @@ const myBrandItems = [
     isPdf: false,
   },
   {
-    name: "OLANS production brandkit.jpg",
+    name: "OLANS production brandkit.png",
     label: "OLANS production brandkit",
-    type: "jpg / brand kit",
-    path: `./OLANS production brandkit.jpg`,
+    type: "png / brand kit",
+    path: `./OLANS production brandkit.png`,
     isPdf: false,
   },
   {
-    name: "-Prinsip Kelima- MENGIKUTI METODE YANG BENAR DALAM BELAJAR.jpg",
+    name: "-Prinsip Kelima- MENGIKUTI METODE YANG BENAR DALAM BELAJAR.png",
     label: "Prinsip Kelima Mengikuti Metode yang Benar dalam Belajar",
-    type: "jpg / poster design",
-    path: `./-Prinsip Kelima- MENGIKUTI METODE YANG BENAR DALAM BELAJAR.jpg`,
+    type: "png / poster design",
+    path: `./-Prinsip Kelima- MENGIKUTI METODE YANG BENAR DALAM BELAJAR.png`,
     isPdf: false,
   },
   {
@@ -73,7 +56,7 @@ const myBrandItems = [
 const ebooks = [
   {
     name: "ARC08_OLAN_champion_CARA MEMBUAT POSTER ACARA DIGITAL KHUSUS UNTUK DESIGNER AMATIR DI CANVA (WEB).pdf",
-    path: `${mediaBase}${encodeURIComponent("ARC08_OLAN_champion_CARA MEMBUAT POSTER ACARA DIGITAL KHUSUS UNTUK DESIGNER AMATIR DI CANVA (WEB)_44fa09f5.pdf")}`,
+    path: `${mediaBase}${encodeURIComponent("ARC08_OLAN_champion_CARA MEMBUAT POSTER ACARA DIGITAL KHUSUS UNTUK DESIGNER AMATIR DI CANVA (WEB).pdf")}`,
   },
 ];
 
