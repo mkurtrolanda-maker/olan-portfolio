@@ -1,6 +1,6 @@
 @font-face {
   font-family: "OlansSymbols";
-  src: url("/OlansPixelFont-Regular.ttf") format("truetype");
+  src: url("./OlansPixelFont-Regular.ttf") format("truetype");
   font-display: swap;
   font-style: normal;
   font-weight: 400;
