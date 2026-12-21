@@ -4,31 +4,31 @@ const videos = [
   {
     name: "visual hereachy by RAID03 PRODUCTION FINAL.mp4",
     label: "visual hereachy by RAID03 production final",
-    path: `./visual hereachy by RAID03 PRODUCTION FINAL_ecd50f3d.mp4`,
+    path: `${mediaBase}${encodeURIComponent("visual hereachy by RAID03 PRODUCTION FINAL_ecd50f3d.mp4")}`,
   },
   {
     name: "from user to chooser V4.mp4",
     label: "from user to chooser V4",
-    path: `./from user to chooser V4_6234bb3d.mp4`,
+    path: `${mediaBase}${encodeURIComponent("from user to chooser V4_6234bb3d.mp4")}`,
   },
 ];
 
 const englishVlogs = [
   {
     name: "Videovlog 3.mp4",
-    path: `./vlog 3_9e537fbe.mp4`,
+    path: `${mediaBase}${encodeURIComponent("vlog 3_9e537fbe.mp4")}`,
   },
   {
     name: "Videovlog 4.mp4",
-    path: `./vlog 4_e79ca0cb.mp4`,
+    path: `${mediaBase}${encodeURIComponent("vlog 4_e79ca0cb.mp4")}`,
   },
   {
     name: "Videovlog 5.mp4",
-    path: `./vlog 5_613cf2d0.mp4`,
+    path: `${mediaBase}${encodeURIComponent("vlog 5_613cf2d0.mp4")}`,
   },
   {
     name: "Videovlog 6.mp4",
-    path: `./vlog 6_a01b7a74.mp4`,
+    path: `${mediaBase}${encodeURIComponent("vlog 6_a01b7a74.mp4")}`,
   },
 ];
 
@@ -73,7 +73,7 @@ const myBrandItems = [
 const ebooks = [
   {
     name: "ARC08_OLAN_champion_CARA MEMBUAT POSTER ACARA DIGITAL KHUSUS UNTUK DESIGNER AMATIR DI CANVA (WEB).pdf",
-    path: `./ARC08_OLAN_champion_CARA MEMBUAT POSTER ACARA DIGITAL KHUSUS UNTUK DESIGNER AMATIR DI CANVA (WEB)_44fa09f5.pdf`,
+    path: `${mediaBase}${encodeURIComponent("ARC08_OLAN_champion_CARA MEMBUAT POSTER ACARA DIGITAL KHUSUS UNTUK DESIGNER AMATIR DI CANVA (WEB)_44fa09f5.pdf")}`,
   },
 ];
 
