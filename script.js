@@ -1,34 +1,32 @@
-const mediaBase = "/manus-storage/";
-
 const videos = [
   {
     name: "visual hereachy by RAID03 PRODUCTION FINAL.mp4",
     label: "visual hereachy by RAID03 production final",
-    path: `${mediaBase}${encodeURIComponent("visual hereachy by RAID03 PRODUCTION FINAL_ecd50f3d.mp4")}`,
+    path: `./visual hereachy by RAID03 PRODUCTION FINAL_ecd50f3d.mp4`,
   },
   {
     name: "from user to chooser V4.mp4",
     label: "from user to chooser V4",
-    path: `${mediaBase}${encodeURIComponent("from user to chooser V4_6234bb3d.mp4")}`,
+    path: `./from user to chooser V4_6234bb3d.mp4`,
   },
 ];
 
 const englishVlogs = [
   {
     name: "Videovlog 3.mp4",
-    path: `${mediaBase}public/${encodeURIComponent("vlog 3_9e537fbe.mp4")}`,
+    path: `./vlog 3_9e537fbe.mp4`,
   },
   {
     name: "Videovlog 4.mp4",
-    path: `${mediaBase}public/${encodeURIComponent("vlog 4_e79ca0cb.mp4")}`,
+    path: `./vlog 4_e79ca0cb.mp4`,
   },
   {
     name: "Videovlog 5.mp4",
-    path: `${mediaBase}public/${encodeURIComponent("vlog 5_613cf2d0.mp4")}`,
+    path: `./vlog 5_613cf2d0.mp4`,
   },
   {
     name: "Videovlog 6.mp4",
-    path: `${mediaBase}public/${encodeURIComponent("vlog 6_a01b7a74.mp4")}`,
+    path: `./vlog 6_a01b7a74.mp4`,
   },
 ];
 
@@ -37,35 +35,35 @@ const myBrandItems = [
     name: "artboard with text light.png",
     label: "artboard with text light",
     type: "png / brand identity",
-    path: `./assets/artboard with text light.png`,
+    path: `./artboard with text light.png`,
     isPdf: false,
   },
   {
     name: "artboard with text.png",
     label: "artboard with text",
     type: "png / brand identity",
-    path: `./assets/artboard with text.png`,
+    path: `./artboard with text.png`,
     isPdf: false,
   },
   {
     name: "OLANS production brandkit.jpg",
     label: "OLANS production brandkit",
     type: "jpg / brand kit",
-    path: `./assets/OLANS production brandkit.jpg`,
+    path: `./OLANS production brandkit.jpg`,
     isPdf: false,
   },
   {
     name: "-Prinsip Kelima- MENGIKUTI METODE YANG BENAR DALAM BELAJAR.jpg",
     label: "Prinsip Kelima Mengikuti Metode yang Benar dalam Belajar",
     type: "jpg / poster design",
-    path: `./assets/-Prinsip Kelima- MENGIKUTI METODE YANG BENAR DALAM BELAJAR.jpg`,
+    path: `./-Prinsip Kelima- MENGIKUTI METODE YANG BENAR DALAM BELAJAR.jpg`,
     isPdf: false,
   },
   {
     name: "Sesuatu yang besar akan dimulai..pdf",
     label: "Sesuatu yang besar akan dimulai",
     type: "pdf / brand poster",
-    path: `./assets/Sesuatu yang besar akan dimulai..pdf`,
+    path: `./Sesuatu yang besar akan dimulai..pdf`,
     isPdf: true,
   },
 ];
@@ -73,7 +71,7 @@ const myBrandItems = [
 const ebooks = [
   {
     name: "ARC08_OLAN_champion_CARA MEMBUAT POSTER ACARA DIGITAL KHUSUS UNTUK DESIGNER AMATIR DI CANVA (WEB).pdf",
-    path: `${mediaBase}${encodeURIComponent("ARC08_OLAN_champion_CARA MEMBUAT POSTER ACARA DIGITAL KHUSUS UNTUK DESIGNER AMATIR DI CANVA (WEB)_44fa09f5.pdf")}`,
+    path: `./ARC08_OLAN_champion_CARA MEMBUAT POSTER ACARA DIGITAL KHUSUS UNTUK DESIGNER AMATIR DI CANVA (WEB)_44fa09f5.pdf`,
   },
 ];
 
