@@ -18,6 +18,7 @@ const mime = {
   ".webp": "image/webp",
   ".pdf": "application/pdf",
   ".mp4": "video/mp4",
+  ".mp3": "audio/mpeg",
   ".ttf": "font/ttf",
   ".rar": "application/vnd.rar",
   ".doc": "application/msword",

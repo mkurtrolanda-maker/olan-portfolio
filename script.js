@@ -573,6 +573,29 @@ function setupWarningState() {
   });
 }
 
+function setupGameoverTarget() {
+  const targets = [...document.querySelectorAll("[data-gameover-target]")];
+  if (!targets.length) return;
+
+  let activeIndex = -1;
+  function rotateTarget() {
+    targets[activeIndex]?.classList.remove("is-gameover-target");
+    activeIndex = (activeIndex + 1) % targets.length;
+    targets[activeIndex].classList.add("is-gameover-target");
+  }
+
+  targets.forEach((target) => {
+    target.addEventListener("click", (event) => {
+      if (!target.classList.contains("is-gameover-target")) return;
+      event.preventDefault();
+      window.location.href = "./GameoverState.html";
+    });
+  });
+
+  rotateTarget();
+  window.setInterval(rotateTarget, 60_000);
+}
+
 renderVideos();
 renderEnglishVlogs();
 renderMyBrand();
@@ -586,4 +609,5 @@ setupFooterEndButton();
 setupAchievements();
 setupHardwareDownload();
 setupWarningState();
+setupGameoverTarget();
 setupPageLoader();
