@@ -155,8 +155,17 @@ section { scroll-margin-top: 74px; }
 .gallery-plus-play::after { border-bottom: 21px solid transparent; border-left: 34px solid #777; border-top: 21px solid transparent; content: ""; margin-left: 8px; }
 
 .video-frame img { background: #a8a8a8; display: block; height: 100%; object-fit: cover; width: 100%; }
-.brand-pdf-preview { align-items: center; color: var(--ink); display: flex; font-size: 11px; height: 100%; justify-content: center; text-decoration: none; width: 100%; }
-.brand-pdf-preview:hover, .brand-pdf-preview:focus-visible { text-decoration: underline; }
+.brand-image-preview { display: block; height: 100%; width: 100%; }
+.brand-pdf-preview { align-items: center; background: radial-gradient(circle at 20% 28%, rgba(173, 0, 87, .52), transparent 25%), radial-gradient(circle at 78% 74%, rgba(0, 77, 133, .45), transparent 28%), linear-gradient(125deg, #09000a 0%, #310014 52%, #09030f 100%); color: var(--ebook-ink); display: flex; flex-direction: column; gap: 8px; height: 100%; justify-content: center; overflow: hidden; padding: 14px; position: relative; text-align: center; text-decoration: none; width: 100%; }
+.brand-pdf-preview::before, .brand-pdf-preview::after { border: 1px solid rgba(255, 37, 127, .35); border-radius: 48%; content: ""; height: 100px; position: absolute; transform: rotate(-17deg); width: 300px; }
+.brand-pdf-preview::before { left: -120px; top: -35px; }
+.brand-pdf-preview::after { bottom: -40px; right: -130px; transform: rotate(23deg); }
+.brand-pdf-preview > * { position: relative; z-index: 1; }
+.brand-pdf-label { color: rgba(255, 255, 255, .78); font-size: 7px; letter-spacing: .05em; }
+.brand-pdf-preview strong { font-size: clamp(11px, 1.7vw, 18px); letter-spacing: -.04em; line-height: 1.1; max-width: 360px; overflow-wrap: anywhere; }
+.brand-pdf-preview .ebook-link { font-size: 7px; padding: 7px 10px; }
+.brand-pdf-preview:hover .ebook-link, .brand-pdf-preview:focus-visible .ebook-link { background: var(--ebook-ink); color: #16020d; }
+.brand-pdf-preview:focus-visible { outline: 2px solid var(--ebook-ink); outline-offset: -4px; }
 .media-card--brand .video-frame { background: #ffffff; }
 .media-card--brand .video-frame img { background: #ffffff; object-fit: contain; }
 .death-video { background: #000; display: block; max-height: 82vh; width: min(100%, 940px); }
