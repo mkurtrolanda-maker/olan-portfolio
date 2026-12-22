@@ -13,7 +13,28 @@ const videos = [
   },
 ];
 
-const englishVlogs = [];
+const englishVlogs = [
+  {
+    name: "vlog 3.mp4",
+    label: "English vlog 3",
+    path: `${mediaBase}${encodeURIComponent("vlog 3.mp4")}`,
+  },
+  {
+    name: "vlog 4.mp4",
+    label: "English vlog 4",
+    path: `${mediaBase}${encodeURIComponent("vlog 4.mp4")}`,
+  },
+  {
+    name: "vlog 5.mp4",
+    label: "English vlog 5",
+    path: `${mediaBase}${encodeURIComponent("vlog 5.mp4")}`,
+  },
+  {
+    name: "vlog 6.mp4",
+    label: "English vlog 6",
+    path: `${mediaBase}${encodeURIComponent("vlog 6.mp4")}`,
+  },
+];
 
 const myBrandItems = [
   {
