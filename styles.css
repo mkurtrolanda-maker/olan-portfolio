@@ -60,11 +60,11 @@ button, input { font: inherit; }
 .site-shell { overflow: hidden; visibility: hidden; }
 body.has-proceeded .site-shell { visibility: visible; }
 
-.warning-state { align-items: flex-start; background: #ffffff; color: #111111; display: flex; inset: 0; justify-content: center; overflow-y: auto; padding: clamp(36px, 9vh, 90px) 24px 40px; position: fixed; text-align: center; z-index: 40; }
+.warning-state { align-items: flex-start; background: #000000; color: #ffffff; display: flex; inset: 0; justify-content: center; overflow-y: auto; padding: clamp(36px, 9vh, 90px) 24px 40px; position: fixed; text-align: center; z-index: 20; }
 .warning-state[hidden] { display: none !important; }
 .warning-content { margin: 0 auto; max-width: 680px; width: 100%; }
 .warning-title { animation: warning-vibrate .12s linear infinite; color: #d00000; font-size: clamp(3rem, 10vw, 6.5rem); font-weight: 900; letter-spacing: .08em; line-height: 1; margin: 0 0 36px; }
-.warning-copy { animation: warning-vibrate .12s linear infinite; font-size: clamp(1rem, 2.5vw, 1.25rem); line-height: 1.7; margin: 0 auto 38px; max-width: 640px; }
+.warning-copy { animation: warning-vibrate .12s linear infinite; color: #ffffff; font-size: clamp(1rem, 2.5vw, 1.25rem); line-height: 1.7; margin: 0 auto 38px; max-width: 640px; }
 .warning-proceed { background: #d00000; border: 2px solid #d00000; color: #ffffff; cursor: pointer; font-size: 1rem; font-weight: 700; letter-spacing: .06em; min-height: 48px; min-width: 150px; padding: 12px 24px; text-transform: uppercase; transition: background-color .2s ease, color .2s ease; }
 .warning-proceed:hover, .warning-proceed:focus-visible { background: #ffffff; color: #d00000; outline: 2px solid #d00000; outline-offset: 4px; }
 
