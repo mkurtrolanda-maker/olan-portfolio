@@ -218,8 +218,8 @@ function renderMyBrand() {
       <div class="video-frame">
         ${
           item.isPdf
-            ? `<a class="brand-pdf-preview" href="${item.path}" target="_blank" rel="noreferrer">open pdf ↗</a>`
-            : `<img src="${item.path}" alt="${item.label}" loading="lazy" />`
+            ? `<a class="brand-pdf-preview" href="${item.path}" target="_blank" rel="noopener noreferrer" aria-label="Open ${item.label} PDF in a new tab"><span class="brand-pdf-label">pdf / brand poster</span><strong>${item.label}</strong><span class="ebook-link">open in new tab ↗</span></a>`
+            : `<a class="brand-image-preview" href="${item.path}" target="_blank" rel="noopener noreferrer" aria-label="Preview ${item.label} in a new tab"><img src="${item.path}" alt="${item.label}" loading="lazy" /></a>`
         }
       </div>
       <div class="media-meta">
