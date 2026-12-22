@@ -561,6 +561,18 @@ function setupPageLoader() {
   window.setTimeout(reveal, 2400);
 }
 
+function setupWarningState() {
+  const warning = document.querySelector("#warning-state");
+  const proceed = document.querySelector("#warning-proceed");
+  if (!warning || !proceed) return;
+
+  proceed.addEventListener("click", () => {
+    warning.hidden = true;
+    document.body.classList.add("has-proceeded");
+    window.location.hash = "welcome";
+  });
+}
+
 renderVideos();
 renderEnglishVlogs();
 renderMyBrand();
@@ -573,4 +585,5 @@ setupScrollNav();
 setupFooterEndButton();
 setupAchievements();
 setupHardwareDownload();
+setupWarningState();
 setupPageLoader();
