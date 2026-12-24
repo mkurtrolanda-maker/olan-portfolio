@@ -169,6 +169,16 @@ section { scroll-margin-top: 74px; }
 .gallery-plus-video-frame video { background: #8d8d8d; display: block; height: 100%; object-fit: cover; width: 100%; }
 .gallery-plus-video-label { font-size: 10px; margin: 11px 0 0; }
 .gallery-plus-video-label span { color: var(--muted); display: inline-block; margin-right: 10px; }
+.arc-phases-section { margin: 128px auto 0; max-width: 1280px; }
+.arc-phases-heading { margin-bottom: 28px; text-align: center; }
+.arc-phases-heading h3 { font-size: clamp(1.8rem, 3.2vw, 3rem); letter-spacing: -.045em; margin: 0; }
+.arc-phases-scroll { overflow-x: auto; }
+.arc-phases-grid { border: 1px solid var(--line); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); min-width: 900px; }
+.arc-phase-column { min-height: 300px; padding: 24px; }
+.arc-phase-column + .arc-phase-column { border-left: 1px solid var(--line); }
+.arc-phase-column h4 { font-size: clamp(1.1rem, 1.5vw, 1.45rem); letter-spacing: -.035em; line-height: 1.15; margin: 0 0 32px; }
+.arc-phase-column h5 { font-size: 10px; letter-spacing: .08em; margin: 0 0 8px; text-transform: uppercase; }
+.arc-phase-column p { font-size: 12px; line-height: 1.5; margin: 0 0 24px; }
 .gallery-plus-divider { border-top: 1px solid var(--line); margin: 128px auto 0; max-width: 1280px; padding-top: 128px; }
 .hardware-presentation { align-items: center; background: radial-gradient(circle at 20% 28%, rgba(173, 0, 87, .52), transparent 25%), radial-gradient(circle at 78% 74%, rgba(0, 77, 133, .45), transparent 28%), linear-gradient(125deg, #09000a 0%, #310014 52%, #09030f 100%); color: #ffffff; display: flex; justify-content: center; min-height: clamp(520px, 62vw, 760px); overflow: hidden; padding: 80px 24px; position: relative; text-align: center; }
 .hardware-presentation::before, .hardware-presentation::after { border: 2px solid rgba(255, 37, 127, .28); border-radius: 48%; content: ""; height: 220px; position: absolute; transform: rotate(-17deg); width: 640px; }
@@ -320,6 +330,13 @@ body.secret-open { overflow: hidden; }
   .gallery-plus-grid { gap: 22px; grid-template-columns: 1fr; }
   .gallery-plus-video-label { font-size: 16px; margin: 8px 0 0; }
   .gallery-plus-video-label span { margin-right: 8px; }
+  .arc-phases-section { margin-top: 72px; }
+  .arc-phases-heading { margin-bottom: 20px; text-align: left; }
+  .arc-phases-heading h3 { font-size: clamp(1.8rem, 8vw, 2.3rem); }
+  .arc-phase-column { min-height: 280px; padding: 20px; }
+  .arc-phase-column h4 { font-size: 20px; }
+  .arc-phase-column h5 { font-size: 14px; }
+  .arc-phase-column p { font-size: 16px; line-height: 1.5; }
   .gallery-plus-divider { margin-top: 72px; padding-top: 72px; }
   .hardware-presentation { min-height: 560px; padding: 56px 22px; }
   .hardware-presentation h3 { font-size: clamp(2.2rem, 11vw, 3.35rem); margin-bottom: 22px; }
