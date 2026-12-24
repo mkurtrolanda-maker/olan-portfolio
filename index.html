@@ -15,7 +15,7 @@
       body.has-proceeded .site-shell { visibility: visible; }
       .warning-state { align-items: center; background: #000000; color: #ffffff; display: flex; inset: 0; justify-content: center; padding: 24px; position: fixed; z-index: 20; }
     </style>
-    <link rel="stylesheet" href="./styles.css?v=gameover-state-1" />
+    <link rel="stylesheet" href="./styles.css?v=tutorial-streamer-mode-1" />
   </head>
   <body>
     <div class="page-loader" role="status" aria-live="polite">
@@ -37,6 +37,24 @@
         <button class="warning-proceed" id="warning-proceed" type="button">Proceed</button>
       </div>
     </main>
+
+    <section class="warning-state tutorial-state" id="tutorial-state" aria-labelledby="tutorial-title" hidden>
+      <div class="warning-content">
+        <h1 class="warning-title" id="tutorial-title">HOW TO PLAY</h1>
+        <p class="warning-copy">find 2 enchievements to unlocked more projects that i maked. if you see some odd button, don't press it.</p>
+        <button class="warning-proceed" id="tutorial-proceed" type="button">Proceed</button>
+      </div>
+    </section>
+
+    <section class="streamer-mode-state" id="streamer-mode-state" aria-labelledby="streamer-mode-title" hidden>
+      <div class="streamer-mode-content">
+        <h1 id="streamer-mode-title">Turn on streamer mode?</h1>
+        <div class="streamer-mode-buttons">
+          <button class="warning-proceed" id="streamer-mode-yes" type="button">Yes</button>
+          <button class="warning-proceed" id="streamer-mode-no" type="button">No</button>
+        </div>
+      </div>
+    </section>
 
     <div class="site-shell">
       <header class="topbar" aria-label="Site header">
@@ -295,6 +313,6 @@
     <button class="scroll-nav" type="button" aria-label="Kembali ke daftar isi">
       <span class="symbol" aria-hidden="true">↑</span> back to list
     </button>
-    <script src="./script.js?v=gameover-state-1" defer></script>
+    <script src="./script.js?v=tutorial-streamer-mode-1" defer></script>
   </body>
 </html>

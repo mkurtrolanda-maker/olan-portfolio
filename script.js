@@ -564,13 +564,38 @@ function setupPageLoader() {
 function setupWarningState() {
   const warning = document.querySelector("#warning-state");
   const proceed = document.querySelector("#warning-proceed");
-  if (!warning || !proceed) return;
+  const tutorial = document.querySelector("#tutorial-state");
+  const tutorialProceed = document.querySelector("#tutorial-proceed");
+  const streamerMode = document.querySelector("#streamer-mode-state");
+  const streamerModeYes = document.querySelector("#streamer-mode-yes");
+  const streamerModeNo = document.querySelector("#streamer-mode-no");
+  if (!warning || !proceed || !tutorial || !tutorialProceed || !streamerMode || !streamerModeYes || !streamerModeNo) return;
 
   proceed.addEventListener("click", () => {
     warning.hidden = true;
+    if (window.localStorage.getItem("olan-streamer-mode") !== null) {
+      document.body.classList.add("has-proceeded");
+      window.location.hash = "welcome";
+      return;
+    }
+    tutorial.hidden = false;
+  });
+
+  tutorialProceed.addEventListener("click", () => {
+    tutorial.hidden = true;
+    streamerMode.hidden = false;
+    streamerModeYes.focus();
+  });
+
+  function chooseStreamerMode(enabled) {
+    window.localStorage.setItem("olan-streamer-mode", enabled ? "enabled" : "disabled");
+    streamerMode.hidden = true;
     document.body.classList.add("has-proceeded");
     window.location.hash = "welcome";
-  });
+  }
+
+  streamerModeYes.addEventListener("click", () => chooseStreamerMode(true));
+  streamerModeNo.addEventListener("click", () => chooseStreamerMode(false));
 }
 
 function setupGameoverTarget() {

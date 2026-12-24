@@ -17,7 +17,11 @@ function finishJumpscare() {
 async function startSequence() {
   retryButton.hidden = true;
   try {
-    await Promise.all([backgroundAudio.play(), jumpscareAudio.play()]);
+    const streamerModeEnabled = window.localStorage.getItem("olan-streamer-mode") === "enabled";
+    const audioToStart = streamerModeEnabled
+      ? [jumpscareAudio.play()]
+      : [backgroundAudio.play(), jumpscareAudio.play()];
+    await Promise.all(audioToStart);
     jumpscareImage.classList.add("is-shaking");
   } catch (error) {
     backgroundAudio.pause();
