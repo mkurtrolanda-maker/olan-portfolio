@@ -126,6 +126,9 @@ section { scroll-margin-top: 74px; }
 .contents-list a.is-gameover-target { animation: gameover-target-shake .16s linear infinite; color: #d00000; }
 .contents-list strong { font-size: 12px; font-weight: 700; text-transform: none; }
 .contents-list .arrow { font-size: 13px; margin-left: 14px; }
+.view-projects-button { align-items: center; background: var(--ink); border: 1px solid var(--ink); color: var(--paper); display: flex; font-size: 10px; font-weight: 700; gap: 10px; justify-content: center; margin: 22px auto 0; min-height: 42px; padding: 0 20px; text-decoration: none; text-transform: uppercase; transition: background-color .2s ease, color .2s ease; width: fit-content; }
+.view-projects-button:hover, .view-projects-button:focus-visible { background: var(--paper); color: var(--ink); outline: 2px solid var(--ink); outline-offset: 3px; }
+.view-projects-button .symbol { font-size: 12px; }
 .hero-contact-row { align-items: center; border-bottom: 1px solid var(--line); display: flex; font-size: 7px; justify-content: space-between; letter-spacing: .02em; margin: 0 auto; max-width: 1180px; min-height: 36px; }
 .hero-contact-row .symbol { font-size: 11px; }
 
@@ -299,6 +302,7 @@ body.secret-open { overflow: hidden; }
   .contents-list a { min-height: 83px; padding: 0 17px; }
   .contents-list strong { font-size: clamp(1.35rem, 7.2vw, 1.85rem); line-height: 1; }
   .contents-list .arrow { display: none; }
+  .view-projects-button { font-size: 12px; margin-top: 22px; min-height: 48px; }
   .hero-contact-row { max-width: none; min-height: 72px; padding: 0 20px; font-size: 16px; }
   .hero-contact-row .symbol { font-size: 18px; }
 
