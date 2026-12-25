@@ -573,11 +573,6 @@ function setupWarningState() {
 
   proceed.addEventListener("click", () => {
     warning.hidden = true;
-    if (window.localStorage.getItem("olan-streamer-mode") !== null) {
-      document.body.classList.add("has-proceeded");
-      window.location.hash = "welcome";
-      return;
-    }
     tutorial.hidden = false;
   });
 
